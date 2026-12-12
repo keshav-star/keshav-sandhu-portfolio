@@ -7,7 +7,7 @@ A high-craft, editorial engineering portfolio and production dossier showcasing 
 ## 1. What the Project is About and Contains
 
 ### Purpose & Philosophy
-This project represents the personal engineering practice and production portfolio of **Keshav Sandhu**, a Full-Stack Product Engineer. The platform is designed around the thesis **"Product systems that perform in practice"**—demonstrating the bridge between nuanced human-centered interaction design and dependable, scalable backend systems.
+This project represents the personal engineering practice and production portfolio of **Keshav Sandhu**, a Full-Stack Product Engineer. The platform is designed around the thesis **"I build product systems that perform in practice"**—demonstrating the bridge between nuanced human-centered interaction design and dependable, scalable backend systems.
 
 Rather than presenting surface-level mockups, the portfolio emphasizes production-tested software, architectural trade-offs, and measurable outcomes.
 
