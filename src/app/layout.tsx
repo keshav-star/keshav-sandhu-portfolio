@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Instrument_Serif, Plus_Jakarta_Sans, Geist_Mono } from "next/font/google";
+import Script from "next/script";
 import "@/styles/globals.css";
 import { metadataBase, siteName, siteUrl } from "@/lib/site";
 import { StudioCursor } from "@/components/ui/StudioCursor";
@@ -81,6 +82,18 @@ export default function RootLayout({
       <body>
         <StudioCursor />
         {children}
+        <Script
+          src="https://www.googletagmanager.com/gtag/js?id=G-LC00WEJXK4"
+          strategy="afterInteractive"
+        />
+        <Script id="google-analytics" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'G-LC00WEJXK4');
+          `}
+        </Script>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
